@@ -1,4 +1,7 @@
 package com.lms.careermnds.product;
 
-public class ProductResponseDTO {
-}
+public record ProductResponseDTO (
+    Long createdBy,
+    String title,
+    String description
+) {}
